@@ -20,8 +20,8 @@
   </organizations>
   <resources>
     <resource identifier="RESOURCE_1" type="webcontent" adlcp:scormtype="sco" href="index.html">
-      <file href="assets/index-BgnkmuhE.css"/>
-      <file href="assets/index-CB8afMYQ.js"/>
+      <file href="assets/index-BWkeLUeR.js"/>
+      <file href="assets/index-BqfuVzqV.css"/>
       <file href="favicon.svg"/>
       <file href="icons.svg"/>
       <file href="index.html"/>
